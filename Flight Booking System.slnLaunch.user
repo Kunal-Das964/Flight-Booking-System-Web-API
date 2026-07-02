@@ -1,0 +1,16 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Flight Booking System\\Flight Booking System.csproj",
+        "Action": "Start",
+        "DebugTarget": "http"
+      },
+      {
+        "Path": "FlightBookingClient\\FlightBookingClient.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

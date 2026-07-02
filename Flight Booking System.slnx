@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Flight Booking System/Flight Booking System.csproj" />
+  <Project Path="FlightBookingClient/FlightBookingClient.csproj" Id="c222d0cd-01f0-412e-a1d5-d1e4f6e94a45" />
+</Solution>

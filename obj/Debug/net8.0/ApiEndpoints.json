@@ -1,0 +1,101 @@
+[
+  {
+    "ContainingType": "Flight_Booking_System.Controllers.FlightController",
+    "Method": "DeleteFlight",
+    "RelativePath": "api/Flight/DeleteFlight",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FlightId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Flight_Booking_System.Controllers.FlightController",
+    "Method": "GetAllDetails",
+    "RelativePath": "api/Flight/GetAllDetails",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Flight_Booking_System.Controllers.FlightController",
+    "Method": "GetFlightById",
+    "RelativePath": "api/Flight/GetFlightById/{FlightID}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FlightID",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Flight_Booking_System.Controllers.FlightController",
+    "Method": "Post",
+    "RelativePath": "api/Flight/Post",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FlightNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "SourceCity",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DestinationCity",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DepartureTime",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "Price",
+        "Type": "System.Decimal",
+        "IsRequired": false
+      },
+      {
+        "Name": "AvailableSeats",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Flight_Booking_System.Controllers.FlightController",
+    "Method": "Put",
+    "RelativePath": "api/Flight/Put",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "flight",
+        "Type": "Flight",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
